@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reporta una incidència</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="formulari" novalidate>
+    <h1>Reporta una incidència</h1>
+
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom">
+    <span class="error" id="error-nom"></span>
+
+    <label for="email">Correu electrònic</label>
+    <input type="email" id="email" name="email">
+    <span class="error" id="error-email"></span>
+
+    <label for="tipus">Tipus d'incidència</label>
+    <select id="tipus" name="tipus">
+      <option value="">-- Selecciona --</option>
+      <option value="vmp">VMP (patinets, etc.)</option>
+      <option value="transit">Trànsit</option>
+      <option value="infraestructura">Infraestructura</option>
+    </select>
+    <span class="error" id="error-tipus"></span>
+
+    <label for="descripcio">Descripció</label>
+    <textarea id="descripcio" name="descripcio" rows="4"></textarea>
+    <span class="error" id="error-descripcio"></span>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <script src="validacio.js"></script>
+</body>
+</html>
