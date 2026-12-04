@@ -3,7 +3,7 @@
 **Autors:** Isaac Bravo Carmona (NIU: 1794726) i Martí Serra (NIU: 1797883)
 
 ## Enllaços del projecte
-- **Repositori GitHub:** [Posa aquí l'enllaç al teu GitHub]
+- **Repositori GitHub:** (https://github.com/MartiSerraa/Observatori-de-Mobilitat-i-Seguretat-Urbana)
 - **Lloc web WordPress (Part 3):** observatoridemobilitatiseguretaturbana.wordpress.com
 
 ## Estat del desenvolupament (Lliurament 2)
