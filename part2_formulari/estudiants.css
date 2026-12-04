@@ -1,0 +1,101 @@
+/* Estils propis dels resultats (apartat 2.5) */
+
+/* 1. Targeta de resultat */
+.res-targeta {
+  background: #f4f8f7;
+  border-left: 6px solid #1f6f5c;
+  border-radius: 6px;
+  padding: 1rem 1.4rem;
+  margin: 0.8rem 0;
+  max-width: 520px;
+}
+
+/* 2. Etiqueta de la targeta */
+.res-etiqueta {
+  margin: 0;
+  color: #4a5a57;
+  font-size: 0.95rem;
+}
+
+/* 3. Valor destacat */
+.res-valor {
+  margin: 0.2rem 0;
+  color: #1f6f5c;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* 4. Detall secundari */
+.res-detall {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* 5. Llista de districtes */
+.res-llista {
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0;
+  max-width: 520px;
+  border: 1px solid #d5dedc;
+  border-radius: 6px;
+}
+
+.res-llista li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0.9rem;
+  border-bottom: 1px solid #e5ecea;
+}
+
+.res-llista li:last-child {
+  border-bottom: none;
+}
+
+/* 6. Files alternades */
+.res-llista li:nth-child(even) {
+  background: #fafcfb;
+}
+
+/* 7. Ressaltat en passar el ratolí */
+.res-llista li:hover {
+  background: #e3f0ed;
+}
+
+/* 8. Districte desconegut destacat */
+.res-llista li.res-desconegut {
+  color: #b03a2e;
+  font-style: italic;
+}
+
+/* 9. Total final */
+.res-total {
+  font-weight: bold;
+  color: #1f6f5c;
+}
+
+/* 10. Selector de l'exercici 4 */
+#resultats select {
+  padding: 0.5rem;
+  margin-left: 0.5rem;
+  border: 1px solid #1f6f5c;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+#resultat-districte {
+  margin-top: 1rem;
+}
+
+/* Adaptació a pantalles petites */
+@media (max-width: 600px) {
+  .res-valor {
+    font-size: 1.6rem;
+  }
+  .res-llista li {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+}
