@@ -1,54 +1,46 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
-    background-color: #f9f9f9;
-    color: #333;
-}
-
-header {
-    background-color: #2c3e50;
-    color: white;
-    padding: 1.5rem 0;
-    text-align: center;
-}
-
-nav ul {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-}
-
-nav a {
-    color: #1abc9c;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-    color: #fff;
-}
-
-.hero {
-    text-align: center;
-    padding: 4rem 2rem;
-    background-color: #fff;
-    margin: 20px auto;
-    max-width: 800px;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-
-footer {
-    background-color: #2c3e50;
-    color: white;
-    text-align: center;
-    padding: 1rem 0;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+:root{--fosc:#17324d;--groc:#f2b705;--clar:#f6f4ef;--text:#1d2630;--gris:#5b6672}
+*{box-sizing:border-box}
+body{margin:0;font:1.05rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--clar);color:var(--text)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;color:var(--fosc)}
+h1{font-size:2.2rem}h2{font-size:1.5rem}
+main{max-width:56rem;margin:0 auto;padding:1.5rem 1.2rem 3rem}
+a{color:var(--fosc)}
+:focus-visible{outline:3px solid var(--groc);outline-offset:2px}
+.salta{position:absolute;left:-999px}.salta:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
+.capcalera{background:var(--fosc);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.8rem 1.2rem}
+.marca{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none;font-weight:700}
+nav{display:flex;gap:1.2rem}
+nav a{color:#fff;text-decoration:none;padding:.3rem 0;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--groc)}
+.menu-boto{display:none;background:var(--groc);border:0;border-radius:6px;padding:.5rem .9rem;font:inherit;font-weight:700;color:var(--fosc);cursor:pointer}
+.hero{padding:2.5rem 0 1.5rem;border-bottom:4px solid var(--groc)}
+.boto{display:inline-block;background:var(--fosc);color:#fff;border:0;border-radius:6px;padding:.7rem 1.2rem;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.boto:hover{background:#0e2236}
+.dades dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin:0}
+.dades dl div{border-left:5px solid var(--groc);padding:.4rem 1rem;background:#fff}
+dt{color:var(--gris);font-size:.9rem}dd{margin:0;font-size:1.4rem;font-weight:700;color:var(--fosc)}
+.enllacos li{margin:.5rem 0}
+.faq button{all:unset;display:block;width:100%;cursor:pointer;padding:.7rem 0;border-bottom:1px solid #cfc9bc;font:inherit;font-weight:600;color:var(--fosc)}
+.faq button::after{content:"+";float:right;font-size:1.4rem;line-height:1}
+.faq button[aria-expanded="true"]::after{content:"\2212"}
+.faq h3{margin:0;font-size:1.05rem;font-family:inherit}
+.resposta{padding:.3rem 0 .8rem}
+.filtres{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+.filtres button{border:2px solid var(--fosc);background:#fff;color:var(--fosc);border-radius:2rem;padding:.4rem 1rem;font:inherit;font-weight:600;cursor:pointer}
+.filtres button.actiu{background:var(--fosc);color:#fff}
+.targetes{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.targetes article{background:#fff;padding:1rem 1.2rem;border-top:5px solid var(--groc)}
+.targetes article[hidden]{display:none}
+form{display:grid;gap:.3rem;max-width:30rem}
+label{font-weight:600;margin-top:.6rem}
+input,textarea{font:inherit;padding:.6rem;border:2px solid #aeb6bf;border-radius:6px}
+input.invalid,textarea.invalid{border-color:#b3261e}
+.error{color:#b3261e;margin:0;min-height:1.2em;font-size:.95rem}
+#confirmacio{font-weight:700;color:#1b6b3a}
+.peu{background:var(--fosc);color:#fff;text-align:center;padding:1rem;font-size:.9rem}
+@media (max-width:640px){
+ h1{font-size:1.7rem}
+ .menu-boto{display:block}
+ nav{display:none;flex-direction:column;width:100%;gap:.2rem}
+ nav.obert{display:flex}
 }
