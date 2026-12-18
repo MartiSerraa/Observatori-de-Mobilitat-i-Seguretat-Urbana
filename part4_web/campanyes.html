@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campanyes | Observatori de Mobilitat i Seguretat Urbana</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="salta" href="#contingut">Salta al contingut</a>
+<header class="capcalera">
+  <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36"><span>Observatori de Mobilitat</span></a>
+  <button class="menu-boto" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Navegació principal">
+    <a href="index.html">Inici</a>
+    <a href="iniciatives.html">Iniciatives i VMP</a>
+    <a href="campanyes.html" aria-current="page">Campanyes</a>
+    <a href="contacte.html">Contacte</a>
+  </nav>
+</header>
+<main id="contingut">
+<h1>Campanyes</h1>
+<p class="intro">Propostes de l'Observatori. Filtra-les per tema.</p>
+<div class="filtres" role="group" aria-label="Filtra per tema">
+  <button class="actiu" data-filtre="tots">Tots</button>
+  <button data-filtre="mobilitat">Mobilitat</button>
+  <button data-filtre="seguretat">Seguretat</button>
+</div>
+<p id="recompte" role="status" aria-live="polite"></p>
+<div class="targetes">
+  <article data-cat="seguretat"><h2>Casc sempre</h2><p>Recordem que el casc redueix el risc de lesions greus en patinet i bicicleta.</p></article>
+  <article data-cat="seguretat"><h2>Respecta el semàfor</h2><p>Els vianants i els VMP també han de respectar la senyalització.</p></article>
+  <article data-cat="mobilitat"><h2>Carrers tranquils</h2><p>Proposem reduir la velocitat als carrers dels barris residencials.</p></article>
+  <article data-cat="mobilitat"><h2>Combina el transport</h2><p>Patinet més transport públic: trajectes curts sense cotxe.</p></article>
+</div>
+</main>
+<footer class="peu"><p>&copy; 2026 Observatori de Mobilitat i Seguretat Urbana · Isaac Bravo Carmona i Martí Serra · Projecte PAI, UAB</p></footer>
+</body>
+</html>

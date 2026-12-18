@@ -1,31 +1,48 @@
 <!DOCTYPE html>
 <html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Observatori de Mobilitat i Seguretat Urbana</title>
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inici | Observatori de Mobilitat i Seguretat Urbana</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Observatori de Mobilitat</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inici</a></li>
-                <li><a href="iniciatives.html">Iniciatives i VMP</a></li>
-                <li><a href="campanyes.html">Campanyes</a></li>
-                <li><a href="contacte.html">Contacte</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section class="hero">
-            <h2>Mobilitat Sostenible i Prevenció als Espais Públics</h2>
-            <p>Benvinguts a l'Observatori. El nostre objectiu és oferir informació sobre pacificació del trànsit, nous models de transport com els VMP i campanyes per reduir la sinistralitat viària a la ciutat.</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 Observatori de Mobilitat i Seguretat Urbana - Isaac Bravo Carmona i Martí Serra</p>
-    </footer>
+<a class="salta" href="#contingut">Salta al contingut</a>
+<header class="capcalera">
+  <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36"><span>Observatori de Mobilitat</span></a>
+  <button class="menu-boto" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Navegació principal">
+    <a href="index.html" aria-current="page">Inici</a>
+    <a href="iniciatives.html">Iniciatives i VMP</a>
+    <a href="campanyes.html">Campanyes</a>
+    <a href="contacte.html">Contacte</a>
+  </nav>
+</header>
+<main id="contingut">
+<section class="hero">
+  <h1>Carrers més segurs, mobilitat més sostenible</h1>
+  <p>Informem sobre pacificació del trànsit, vehicles de mobilitat personal (VMP) i campanyes per reduir els accidents a la ciutat.</p>
+  <a class="boto" href="iniciatives.html">Coneix les iniciatives</a>
+</section>
+<section class="dades" aria-labelledby="t-dades">
+  <h2 id="t-dades">Barcelona 2025 en dades</h2>
+  <p>Extret de les dades obertes de la Guàrdia Urbana (accidents segons causa del conductor), que hem analitzat a la Part 2 del projecte.</p>
+  <dl>
+    <div><dt>Accidents registrats</dt><dd>8.072</dd></div>
+    <div><dt>Dia amb més accidents</dt><dd>Dimecres (1.377)</dd></div>
+    <div><dt>Districte amb més accidents</dt><dd>Eixample (2.009)</dd></div>
+  </dl>
+</section>
+<section>
+  <h2>Què trobaràs aquí</h2>
+  <ul class="enllacos">
+    <li><a href="iniciatives.html">Iniciatives i VMP</a>: què són i com conviure-hi a l'espai públic.</li>
+    <li><a href="campanyes.html">Campanyes</a>: propostes de sensibilització filtrables per tema.</li>
+    <li><a href="contacte.html">Contacte</a>: envia'ns un suggeriment.</li>
+  </ul>
+</section>
+</main>
+<footer class="peu"><p>&copy; 2026 Observatori de Mobilitat i Seguretat Urbana · Isaac Bravo Carmona i Martí Serra · Projecte PAI, UAB</p></footer>
 </body>
 </html>

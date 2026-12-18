@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacte | Observatori de Mobilitat i Seguretat Urbana</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="salta" href="#contingut">Salta al contingut</a>
+<header class="capcalera">
+  <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36"><span>Observatori de Mobilitat</span></a>
+  <button class="menu-boto" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Navegació principal">
+    <a href="index.html">Inici</a>
+    <a href="iniciatives.html">Iniciatives i VMP</a>
+    <a href="campanyes.html">Campanyes</a>
+    <a href="contacte.html" aria-current="page">Contacte</a>
+  </nav>
+</header>
+<main id="contingut">
+<h1>Contacte</h1>
+<p class="intro">Envia'ns un suggeriment. No cal cap compte i les dades no es desen enlloc.</p>
+<form id="contacte" novalidate>
+  <label for="nom">Nom</label>
+  <input id="nom" type="text" autocomplete="off"><p class="error" id="e-nom"></p>
+  <label for="email">Correu electrònic</label>
+  <input id="email" type="text" autocomplete="off"><p class="error" id="e-email"></p>
+  <label for="missatge">Missatge</label>
+  <textarea id="missatge" rows="4"></textarea><p class="error" id="e-missatge"></p>
+  <button class="boto" type="submit">Envia el missatge</button>
+</form>
+<p id="confirmacio" role="status" aria-live="polite"></p>
+</main>
+<footer class="peu"><p>&copy; 2026 Observatori de Mobilitat i Seguretat Urbana · Isaac Bravo Carmona i Martí Serra · Projecte PAI, UAB</p></footer>
+</body>
+</html>
