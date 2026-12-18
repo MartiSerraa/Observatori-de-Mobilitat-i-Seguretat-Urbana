@@ -43,4 +43,4 @@ No cal servidor ni instal·lar res: s'obren els fitxers HTML directament al nave
 Els fitxers inicials (`index.html`, `js/script.js` i `css/style.css`) vénen del repositori del professorat: https://github.com/MarcEsteve/projecte-final-pai. La resolució dels exercicis és a `js/estudiants.js` i `css/estudiants.css`. Les dades són d'Open Data BCN (Guàrdia Urbana de Barcelona, CSV de 2025).
 
 ## Eines d'IA
-Hem fet servir Claude (Anthropic) per completar la Part 3 a WordPress.com i per redactar la memòria. Les imatges de les entrades de WordPress les ha generat la funció d'IA de WordPress.com. Els detalls són a la memòria, apartat 8.
+Hem fet servir Claude (Anthropic) per completar la Part 3 a WordPress.com a partir del que ja teníem i tambè ens ha asistit al fer codi. Les tres imatges de les entrades les ha generat la funció d'imatges per IA de WordPress.com (model de Google). Hem revisat el resultat. 
